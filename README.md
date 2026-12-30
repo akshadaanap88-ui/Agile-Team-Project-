@@ -1,2 +1,2 @@
-# Agile-Team-Project-
-Mini Project for agile pratical
+#Aglie Team project
+#Project Description Objective
